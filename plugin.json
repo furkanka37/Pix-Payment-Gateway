@@ -1,0 +1,14 @@
+{
+    "id": "furkankalafat/pix",
+    "name": "Pix Payment Gateway",
+    "namespace": "Botble\\PIX\\",
+    "provider": "Botble\\PIX\\Providers\\PixServiceProvider",
+    "author": "Furkan Kalafat",
+    "url": "https://wa.me/905436785479",
+    "version": "1.0.0",
+    "description": "Make payments instantly with Pix payment integration.",
+    "minimum_core_version": "7.5.0",
+    "require": [
+        "botble/payment"
+    ]
+}
